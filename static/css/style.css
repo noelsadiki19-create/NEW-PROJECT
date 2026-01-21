@@ -1,0 +1,26 @@
+body{
+    background-color: greenyellow;
+    font-family: sans-serif;
+    margin:0;
+}
+p{
+    color: white;
+}
+#safari{
+    color:maroon;
+}
+.ABC{
+color: orange;
+}
+#header{
+    background-color: aqua;
+    text-align: center;
+    border: 1px solid plum;
+    padding: 20;
+}
+#content{
+    background-color: beige;
+    max-width: 80%;
+    margin: 10px auto;
+    padding: 20px;
+}

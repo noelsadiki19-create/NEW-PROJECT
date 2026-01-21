@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION</title>
+    <style>
+      h2{
+        color: blue;
+        text-align: center;
+      }
+      form{
+        width: 300px;
+        margin: 10px auto;
+      }
+    </style>
+</head>
+<link rel="stylesheet" href="static/css/waps.css">
+<body>
+   <H2>STUDENT REGESTRATION FORM</H2> 
+   <form>
+    <fieldset>
+      <legend>personal information</legend>
+    <label for="">fullname</label>
+    <input type="text" id="fname"requred><br></br>
+    <label for="email">email address</label>
+    <input type="email" id="email"><br></br>
+    <label for="phone">phone number</label>
+    <input type="tel" id="phone" required><br></br>
+    <label for="dob">dateof birth</label>
+    <input type="date" id="dob" required><br></br>
+    <label>gender:</label><br>
+    <label for="male">male</label>
+    <input type="radio" id="male" name="gender"><br>
+    <label for="female">female</label>
+    <input type="radio" id="female" name="gender"><br>
+    </fieldset>
+    <fieldset>
+      <legend>academic information</legend>
+    <label for="caurse">caurse/label>
+      <select name="" id="caurse">
+      <option value="full stack">full stack software development</option>
+<option value="cyber">cyber security</option>
+<option value="datascience">datascience</option>
+<option value="">artificial intelligence</option>
+      </select><br>
+    <label for="file">upload file</label>
+    <input type="file" id="file" accept="image/*"><br>
+    <label for="terms">accept terms and condition</label>
+    <input type="checkbox" id="terms"><br>
+    </fieldset>
+    
+<input type="submit" value="register">
+   </form>
+</body>
+</html>
